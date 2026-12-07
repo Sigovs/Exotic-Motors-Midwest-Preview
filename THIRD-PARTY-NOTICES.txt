@@ -1,0 +1,9 @@
+Third-party components used in this prototype
+
+- Lenis 1.3.27, smooth scroll (js/vendor, css/vendor). MIT License. (c) darkroom.engineering. https://github.com/darkroomengineering/lenis
+- Phosphor Icons (@phosphor-icons/core 2.1.1), icon paths in the pages. MIT License. (c) 2023 Phosphor Icons. https://phosphoricons.com
+- Shutter Text effect, adapted from Joly UI (Johuniq/jolyui). MIT License. https://github.com/Johuniq/jolyui
+- Archivo, the typeface (fonts/). SIL Open Font License 1.1, see fonts/OFL.txt.
+- Map: Google Maps embed (contact page).
+
+Photography: the client's own photographs, plus stand-in press and article photographs where noted in REVIEW-NOTES.md (to be replaced before launch).
