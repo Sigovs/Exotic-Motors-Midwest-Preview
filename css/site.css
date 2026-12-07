@@ -2357,3 +2357,11 @@ html:not(.js) .rv-arr { display: none; }
 .pg-hero-plain .lg-meta { color: var(--muted-on-ink); font-size: var(--t-14); }
 @media (min-width: 1024px) { .lg-toc { max-height: calc(100vh - var(--bar-h) - var(--s6) * 2); overflow-y: auto; overscroll-behavior: contain; } }
 .lenis.lenis-smooth .ct-map-frame iframe { pointer-events: auto; }
+.yc-ph { inset: 0; width: auto; background-size: cover; }
+.yc-ph::before { background: linear-gradient(to right,
+  rgb(13 14 16 / .86) 0%, rgb(13 14 16 / .8) 14%, rgb(13 14 16 / .69) 27%, rgb(13 14 16 / .55) 38%,
+  rgb(13 14 16 / .4) 49%, rgb(13 14 16 / .26) 60%, rgb(13 14 16 / .14) 71%, rgb(13 14 16 / .05) 83%, rgb(13 14 16 / 0) 100%); }
+@media (max-width: 1100px) { .yc-ph { width: auto; } }
+.yc-ph::after { content: ""; position: absolute; inset: 0; background:
+  radial-gradient(ellipse 62% 78% at 18% 58%, rgb(13 14 16 / .62) 0%, rgb(13 14 16 / .46) 34%, rgb(13 14 16 / .2) 62%, rgb(13 14 16 / 0) 100%),
+  linear-gradient(to bottom, rgb(13 14 16 / .58) 0%, rgb(13 14 16 / .34) 20%, rgb(13 14 16 / .12) 38%, rgb(13 14 16 / 0) 54%); }
