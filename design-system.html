@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Design system | Exotic Motors Midwest</title>
+<link rel="icon" href="assets/brand/em-badge.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=175">
+<style>
+  .ds { background: var(--paper); color: var(--ink); }
+  .ds-in { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
+  .ds-hero { background: var(--ink); color: var(--white); padding: var(--s9) 0 var(--s8); }
+  .ds-hero img { height: 40px; width: auto; display: block; margin-bottom: var(--s7); }
+  .ds-hero p { max-width: 64ch; color: var(--muted-on-ink); font-size: var(--t-18); line-height: 1.6; margin: var(--s5) 0 0; }
+  .ds-sec { padding: var(--s9) 0; border-top: 1px solid var(--line-on-paper); }
+  .ds-sec h2 { margin: 0 0 var(--s6); font-size: var(--t-d3); font-weight: 400; font-stretch: 125%; text-transform: uppercase; }
+  .ds-sec h3 { margin: var(--s7) 0 var(--s4); font-size: var(--t-14); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted-on-paper); }
+  .ds-sec p { max-width: 72ch; line-height: 1.6; color: var(--muted-on-paper); }
+  .ds-sw-l { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s5); }
+  .ds-sw { display: grid; gap: var(--s2); padding: var(--s4); background: #fff; border: 1px solid var(--line-on-paper); border-radius: var(--r); font-size: var(--t-14); }
+  .ds-chip { height: 72px; border-radius: var(--r); box-shadow: inset 0 0 0 1px rgba(11,12,14,.12); }
+  .ds-sw code, .ds-tok code, .ds-tbl code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+  .ds-sw small { color: var(--muted-on-paper); }
+  .ds-tok { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
+  .ds-tok li { display: grid; grid-template-columns: 160px 1fr; gap: var(--s4); align-items: center; padding: var(--s2) var(--s3); font-size: var(--t-14); }
+  .ds-sp li { grid-template-columns: 300px 90px 1fr; }
+  .ds-bar { display: block; height: 12px; background: var(--ink); border-radius: 1px; }
+  .ds-tbl { width: 100%; border-collapse: collapse; font-size: var(--t-14); background: #fff; }
+  .ds-tbl th, .ds-tbl td { text-align: left; vertical-align: top; padding: var(--s3) var(--s4); border-bottom: 1px solid var(--line-on-paper); line-height: 1.5; }
+  .ds-tbl thead th { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted-on-paper); }
+  .ds-scroll { overflow-x: auto; border: 1px solid var(--line-on-paper); border-radius: var(--r); }
+  .ds-row { display: flex; flex-wrap: wrap; gap: var(--s5); align-items: center; padding: var(--s6); border-radius: var(--r); }
+  .ds-row.on-ink { background: var(--ink); }
+  .ds-row.on-paper { background: #fff; border: 1px solid var(--line-on-paper); }
+  .ds-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--s6); }
+  .ds-demo-ink { background: var(--ink); color: var(--white); padding: var(--s6); border-radius: var(--r); }
+  .ds-demo-ink .tiles { grid-template-columns: 1fr; max-width: 420px; }
+  .ds-demo-ink .tile { isolation: isolate; }
+  .ds-demo-ink .tile h3 { color: var(--white); }
+  .ds-cars { list-style: none; margin: 0 !important; padding: 0 !important; overflow: visible !important; --cw: 100%; display: block !important; }
+  .ds-cars .car { width: 100%; }
+  .ds-faq { background: var(--paper); padding: var(--s6); border-radius: var(--r); border: 1px solid var(--line-on-paper); }
+  .ds-cmp { background: #fff; padding: var(--s6); border-radius: var(--r); border: 1px solid var(--line-on-paper); max-width: 520px; }
+  .ds-cmp .cmp3-r { display: grid; gap: var(--s2); padding: var(--s4) 0; border-bottom: 1px solid var(--line-on-paper); }
+  .ds-cmp dd { display: flex; gap: var(--s3); align-items: flex-start; margin: 0; }
+  .ds-form { background: var(--ink); padding: var(--s6); border-radius: var(--r); max-width: 520px; }
+  @media (max-width: 699px) { .ds-tok li, .ds-sp li { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body class="ds">
+<header class="ds-hero"><div class="ds-in">
+  <img src="assets/brand/logo-alex.svg" width="249" height="46" alt="Exotic Motors Midwest">
+  <h1 class="disp pg-h"><span class="ln">Design </span><span class="ln ln-2"><b>system</b></span></h1>
+  <p>Reference for the build. Tokens are read from <code>css/site.css</code>; the components below are the pages' own markup, drawn with the site's own stylesheet. Not linked from the site.</p>
+</div></header>
+<main>
+<section class="ds-sec"><div class="ds-in">
+  <h2>Principles</h2>
+  <p><b>One idea:</b> we get you the most money for your car. Auction first, retail when it pays more. The site alternates two worlds of the client's photography: the dark studio (ink chapters) and daylight at the building (paper chapters).</p>
+  <ul class="ds-tok">
+    <li><b>One red action</b><span>Red is "Get my valuation" and nothing else. Every other action is a pill (solid or outline), never an underline; underlines only inside running text.</span></li>
+    <li><b>Photos stay photos</b><span>Clean full-bleed plates or clean-edged frames. No vignettes, no feathered edges. Text on a photo sits on an eased ink gradient only where the copy is, and a second one only if contrast needs it.</span></li>
+    <li><b>Air and edges</b><span>Text never touches the edge of its container: every button, field, card and cell has inner padding from the spacing scale.</span></li>
+    <li><b>Copy is the client's</b><span>Every line comes word for word from the approved brief. Placeholders are visibly tagged (Confirm, Sample reviews, Illustrative example).</span></li>
+    <li><b>Motion that reads</b><span>Headlines slide in from the side and resolve from blur, small text rises, photos come into focus, hairlines draw. Smooth scroll (Lenis). Under reduced motion everything is still and visible.</span></li>
+  </ul>
+</div></section>
+<section class="ds-sec"><div class="ds-in">
+  <h2>Colour</h2>
+  <ul class="ds-sw-l"><li class="ds-sw"><span class="ds-chip" style="background:#0B0C0E"></span><b>--ink</b><code>#0B0C0E</code><span>Studio ground: dark chapters, header, footer, text on paper</span><small>17.6:1 on paper</small></li><li class="ds-sw"><span class="ds-chip" style="background:#131518"></span><b>--surface</b><code>#131518</code><span>Cards and panels on ink</span><small>1.1:1 on ink · 16.5:1 on paper</small></li><li class="ds-sw"><span class="ds-chip" style="background:#F3F3F1"></span><b>--paper</b><code>#F3F3F1</code><span>Daylight ground: light chapters</span><small>17.6:1 on ink</small></li><li class="ds-sw"><span class="ds-chip" style="background:#FFFFFF"></span><b>--white</b><code>#FFFFFF</code><span>Text on ink</span><small>19.6:1 on ink</small></li><li class="ds-sw"><span class="ds-chip" style="background:#B9BDC2"></span><b>--muted-on-ink</b><code>#B9BDC2</code><span>Secondary text on ink</span><small>10.4:1 on ink · 1.7:1 on paper</small></li><li class="ds-sw"><span class="ds-chip" style="background:#5A5F66"></span><b>--muted-on-paper</b><code>#5A5F66</code><span>Secondary text on paper</span><small>3.0:1 on ink · 5.8:1 on paper</small></li><li class="ds-sw"><span class="ds-chip" style="background:#EB0014"></span><b>--red</b><code>#EB0014</code><span>The one accent: the &quot;Get my valuation&quot; button only, never a large area</span><small>4.2:1 on ink · 4.2:1 on paper</small></li><li class="ds-sw"><span class="ds-chip" style="background:#C80012"></span><b>--red-press</b><code>#C80012</code><span>Red button, pressed</span><small>3.2:1 on ink · 5.5:1 on paper</small></li><li class="ds-sw"><span class="ds-chip" style="background:#FF4655"></span><b>current nav item</b><code>#FF4655</code><span>The red lifted to pass AA at 14px on ink (the current page in the nav and footer)</span><small>5.8:1 on ink</small></li><li class="ds-sw"><span class="ds-chip" style="background:#1E6BFF"></span><b>highlight bar</b><code>#1E6BFF</code><span>The bar behind one key word per chapter title, and the focus line under form fields</span><small></small></li></ul>
+  <h3>Lines, fields, glass</h3>
+  <ul class="ds-tok"><li><b>--line-on-ink</b><code>rgba(255, 255, 255, .16)</code></li><li><b>--line-on-paper</b><code>rgba(11, 12, 14, .2)</code></li><li><b>--field</b><code>#1A1C21</code></li><li><b>--field-edge</b><code>rgba(255, 255, 255, .1)</code></li><li><b>--glass-fill</b><code>rgba(11, 12, 14, .56)</code></li><li><b>--glass-fill-bar</b><code>rgba(11, 12, 14, .72)</code></li></ul>
+</div></section>
+<section class="ds-sec"><div class="ds-in">
+  <h2>Type</h2>
+  <p>One family: <b>Archivo</b> (variable, self-hosted <code>fonts/archivo-latin-var.woff2</code>), the display roles at width 125%. Sizes measured on the built pages.</p>
+  <div class="ds-row on-ink">
+    <h2 class="disp" style="margin:0"><span class="ln">Available </span><span class="ln ln-2"><b class="hl">now</b></span></h2>
+  </div>
+  <div class="ds-scroll" style="margin-top:var(--s6)"><table class="ds-tbl"><thead><tr><th>Role</th><th>Class</th><th>Desktop 1440</th><th>Phone 390</th></tr></thead><tbody><tr><th>Hero title</th><td><code>.hero h1</code></td><td>Archivo 300, width 125%, 57/59, uppercase</td><td>30/31</td></tr><tr><th>Section title</th><td><code>.disp (h2)</code></td><td>Archivo 300, width 125%, 50/52, uppercase; the emphasised words in &lt;b&gt; at 600, white</td><td>28/29</td></tr><tr><th>Page title (inner pages)</th><td><code>.pg-h</code></td><td>Archivo 300, width 125%, 47/49, uppercase</td><td>32/33</td></tr><tr><th>Our part jobs (Home 05)</th><td><code>.p-our .p-t</code></td><td>Archivo 300, width 125%, 49/59, uppercase</td><td>26/31</td></tr><tr><th>Step title (How It Works)</th><td><code>.hw-h</code></td><td>Archivo 400, width 125%, 36/39, uppercase</td><td>24/26</td></tr><tr><th>Review quote</th><td><code>.rv-q p</code></td><td>Archivo 300, 33/43</td><td>22/28</td></tr><tr><th>Footer address</th><td><code>.foot-a</code></td><td>Archivo 300, width 125%, 29/36, uppercase</td><td>20/25</td></tr><tr><th>Tile label (Home 03)</th><td><code>.tile h3</code></td><td>Archivo 300, width 125%, 22/26, uppercase</td><td>18/21</td></tr><tr><th>Car card make</th><td><code>.car .mk</code></td><td>Archivo 400, width 125%, 20/22, uppercase</td><td>18/20</td></tr><tr><th>Lead</th><td><code>.lead, .pg-lead</code></td><td>Archivo 400, 18/28</td><td>16/25</td></tr><tr><th>Body</th><td><code>p</code></td><td>Archivo 400, 18-20/29-31</td><td>16-18/26-28</td></tr><tr><th>FAQ question</th><td><code>.faq-i summary</code></td><td>Archivo 400, 20/26</td><td>18/23</td></tr><tr><th>Main nav</th><td><code>.nav a</code></td><td>Archivo 500, 14/22, uppercase, tracked .08em</td><td>phone menu 16/25</td></tr><tr><th>Chapter numeral</th><td><code>.chap-n</code></td><td>Archivo 400, 14/22, tracked .08em</td><td>same</td></tr><tr><th>Button</th><td><code>.btn</code></td><td>Archivo 600, 16, pill, 48px high</td><td>14-16</td></tr><tr><th>Field label</th><td><code>.f label</code></td><td>Archivo 400, 16 (floats to 12-14 when filled)</td><td>same</td></tr></tbody></table></div>
+</div></section>
+<section class="ds-sec"><div class="ds-in">
+  <h2>Spacing, layout, radius</h2>
+  <ul class="ds-tok ds-sp"><li><span class="ds-bar" style="width:var(--s1)"></span><b>--s1</b><code>4px</code></li><li><span class="ds-bar" style="width:var(--s2)"></span><b>--s2</b><code>8px</code></li><li><span class="ds-bar" style="width:var(--s3)"></span><b>--s3</b><code>12px</code></li><li><span class="ds-bar" style="width:var(--s4)"></span><b>--s4</b><code>16px</code></li><li><span class="ds-bar" style="width:var(--s5)"></span><b>--s5</b><code>24px</code></li><li><span class="ds-bar" style="width:var(--s6)"></span><b>--s6</b><code>32px</code></li><li><span class="ds-bar" style="width:var(--s7)"></span><b>--s7</b><code>48px</code></li><li><span class="ds-bar" style="width:var(--s8)"></span><b>--s8</b><code>64px</code></li><li><span class="ds-bar" style="width:var(--s9)"></span><b>--s9</b><code>96px</code></li><li><span class="ds-bar" style="width:var(--s10)"></span><b>--s10</b><code>128px</code></li><li><span class="ds-bar" style="width:var(--s11)"></span><b>--s11</b><code>176px</code></li></ul>
+  <ul class="ds-tok" style="margin-top:var(--s6)">
+    <li><b>--gut</b><code>clamp(20px, 5vw, 96px)</code></li><li><b>--wrap</b><code>1600px</code></li>
+    <li><b>--bar-h</b><code>88px (64px on phones)</code></li><li><b>--r</b><code>2px corners; pills are fully round</code></li>
+    <li><b>Breakpoints</b><span>1240 (nav → menu) · 1100 (split chapters stack) · 1024 · 900 (phone pill → icon) · 700 (phone composition) · 440 (logo badge only)</span></li>
+  </ul>
+</div></section>
+<section class="ds-sec"><div class="ds-in">
+  <h2>Controls</h2>
+  <div class="ds-row on-ink pg-ink">
+    <a class="btn btn-red" href="#">Get my valuation</a>
+    <a class="btn btn-outline btn-on-ink" href="#">Call (816) 608-8579</a>
+    <a class="tel tel-pill" href="#">(816) 608-8579</a>
+  </div>
+  <div class="ds-row on-paper" style="margin-top:var(--s5)">
+    <a class="btn btn-outline" href="#">See all available cars</a>
+    <span class="chap" style="flex:1 1 320px;margin:0"><span class="chap-n">03</span><span class="hl"></span></span>
+  </div>
+  <div class="ds-grid2" style="margin-top:var(--s6)">
+    <div class="ds-form"><form class="ct-form" onsubmit="return false"><div class="f"><label for="c-name">Name</label><input id="c-name" name="name" type="text" autocomplete="name" required placeholder=" "></div></form></div>
+    <div class="ds-faq"><div class="faq"><details class="faq-i"><summary><span>What is consignment?</span><i aria-hidden="true"></i></summary><div class="faq-a"><p>You keep ownership of your car while we prepare it, market it and sell it for you. When it sells, you receive the proceeds less a fee we agreed on in advance.</p></div></details></div></div>
+  </div>
+</div></section>
+<section class="ds-sec"><div class="ds-in">
+  <h2>Components on the pages</h2>
+  <div class="ds-grid2">
+    <div class="ds-cmp"><h3 style="margin-top:0">Comparison row</h3><dl class="cmp3-dl"><div class="cmp3-r"><dt>What you get</dt><dd><span class="mk mk-n" role="img" aria-label="Drawback"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7l10 10M17 7 7 17"/></svg></span><span>A wholesale number</span></dd></div></dl></div>
+  </div>
+  <h3>Index</h3>
+  <p>Every block, its classes and where to see it. Blocks whose look depends on their section (tiles, car cards, carousels, scenes) are shown in context in <code>reference/</code>; the names below refer to those screenshots.</p>
+  <div class="ds-scroll"><table class="ds-tbl"><thead><tr><th>Block</th><th>Classes</th><th>Behaviour</th><th>See</th></tr></thead><tbody><tr><th>Header</th><td><code>.bar, .nav, .bar-act, .menu-btn, .tel-pill, .tel-ic</code></td><td>Logo, nav (current page in red text), phone pill and red &quot;Get my valuation&quot;. It sticks and turns to .92 ink glass. Below 1240px the nav moves into a menu; below 900px the phone becomes a 44px icon; below 440px the logo shows the EM badge alone. On Home the red button steps aside while the hero form is on screen.</td><td>all pages</td></tr><tr><th>Hero + valuation form</th><td><code>.hero, .val, .val-go, .f</code></td><td>The SF90 at the wall; statement left, a dark glass form card right. Step 1 is the car (Year, Make, Model, Mileage, VIN optional); step 2 is contact plus photos. On tablet and phone the photo sits on top, then the copy, then the card.</td><td>01-home</td></tr><tr><th>Chapter rule</th><td><code>.chap, .chap-n, .hl</code></td><td>Two-digit numeral and a hairline that draws in. It opens every section.</td><td>all pages</td></tr><tr><th>Section title</th><td><code>.disp, .ln, .ln-2, b.hl</code></td><td>Display lines that step right (a &quot;staircase&quot;); one key word per title on the blue highlight bar.</td><td>all pages</td></tr><tr><th>Documentation tiles</th><td><code>.tiles, .tile</code></td><td>Six full-card photos, label and numeral on an ink gradient that follows the label height. Hover: the photo eases in and lightens.</td><td>01-home §03, 02-how-it-works step 4</td></tr><tr><th>Available now carousel</th><td><code>#available, .inv-rail, .cars, .car, .inv-ctl</code></td><td>Full-bleed carousel, at most 4 cars on Home (3 / 2 / 1 in view by width), looping, with arrows, counter, drag and keys. One car: a large feature card. None: the section hides.</td><td>01-home §04</td></tr><tr><th>Car card</th><td><code>.car, .car-tx, .mk, .md, .car-act</code></td><td>Photo with a light dissolve into the card, make and model, Year / Mileage / Price, plus Save, Share, Text to phone and Details. Identical on Home, the SRP and the VDP.</td><td>01-home, 04-inventory</td></tr><tr><th>Your part / Our part</th><td><code>.yc, .yc-ph, .p-our, .p-i</code></td><td>Four photo cards (full image, an eased gradient under the text), then 14 jobs read one at a time on scroll (the current one on the blue bar).</td><td>01-home §05</td></tr><tr><th>Fee example</th><td><code>.fx-*, .st (Shutter Text), .fx-ring, .fx-check</code></td><td>The $15,000 arrives letter by letter; a hand-drawn green marker ring is drawn around it, then a check beside $5,000. Labelled &quot;Illustrative example&quot;.</td><td>01-home §06</td></tr><tr><th>Facility band</th><td><code>.fac, .fac-vid, .tx-play</code></td><td>Pinned photo plate with a looping clip and a &quot;Watch the walk-through&quot; pill that opens the full video dialog.</td><td>01-home §07</td></tr><tr><th>Make cards</th><td><code>.mk-b, .mk-n, .mk-n2, .mk-ar</code></td><td>Nine makes; each opens the valuation form with the make filled in. &quot;Not listed?&quot; CTA below.</td><td>01-home §08</td></tr><tr><th>Video band + dialog</th><td><code>.co-film, .vid-dlg</code></td><td>A 21:9 silent loop with a play button; a native &lt;dialog&gt; plays the full film with sound (Esc / Close / click outside).</td><td>01-home §09, 06-about</td></tr><tr><th>Reviews</th><td><code>.rev, .rv, .rv-s</code></td><td>Editorial carousel of quotes. No hard-coded rating; a &quot;Sample reviews&quot; tag until the live Google feed.</td><td>01-home §10</td></tr><tr><th>Comparison cards</th><td><code>.cmp3, .cmp3-c, .cmp3-r, .mk-y / .mk-n / .mk-o</code></td><td>Three cards on one subgrid, rows aligned. Exotic Motors is the dark card with the logo and wins every row (green check); a neutral answer elsewhere is muted behind a dash.</td><td>03-why-consign</td></tr><tr><th>How It Works steps</th><td><code>.hw-step, .hw-cl, .hw-f, .hw-gen, .hw-doc</code></td><td>Each step: copy beside three photos at three sizes; numeral, copy and photos rise at different speeds. Step 4 is an ink chapter with the tiles.</td><td>02-how-it-works</td></tr><tr><th>Layered scene</th><td><code>.lay, .lay-l, .lay-head, [data-par]</code></td><td>About 03: one photo in four depth layers (plate, headline, car, lawn), each rising at its own speed.</td><td>06-about</td></tr><tr><th>FAQ</th><td><code>.faq, .faq-i, .faq-a</code></td><td>Native &lt;details&gt;; opens and closes smoothly; keyboard focus fills the plus disc (no box).</td><td>07-faq-contact</td></tr><tr><th>Contact + map</th><td><code>.ct-*, .ct-map-frame</code></td><td>Details, hours (Confirm tag), map embed toned to ink, message form.</td><td>07-faq-contact</td></tr><tr><th>SRP</th><td><code>.inv, .inv-make, .inv-chip, .inv-nomatch</code></td><td>Search, make dropdown and chips, year / price / mileage filters, sort, empty and no-match states.</td><td>04-inventory</td></tr><tr><th>VDP</th><td><code>.vdp-*, .vdp-drawer, .vdp-row</code></td><td>Gallery with arrows and a thumbnail strip, price panel (Call, Ask about this car drawer with the car preset, Save / Share / Text), Financing and Schedule a viewing rows, description, details, equipment, other cars.</td><td>05-vehicle-sf90</td></tr><tr><th>Footer</th><td><code>.foot, .foot-nav, .foot-legal</code></td><td>Address, phone, hours, nav, legal row (Terms · Privacy Policy · Sitemap) and &quot;Powered by All Auto Network&quot;.</td><td>all pages</td></tr></tbody></table></div>
+</div></section>
+</main>
+</body>
+</html>
